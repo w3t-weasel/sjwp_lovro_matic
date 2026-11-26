@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .blue {
+        height: 500px;
+        width: 800px;
+        background-color: #02529c;
+        position: relative;
+        z-index: 0;
+      }
+      .redX {
+        background-color: #dc1e35;
+        height: 500px;
+        width: 50px;
+        position: absolute;
+        left: 250px;
+        z-index: 2;
+      }
+      .redY {
+        background-color: #dc1e35;
+        height: 50px;
+        width: 800px;
+        position: absolute;
+        top: 225px;
+        z-index: 2;
+      }
+      .whiteX {
+        height: 500px;
+        width: 100px;
+        background-color: white;
+        position: absolute;
+        left: 225px;
+        z-index: 1;
+      }
+      .whiteY {
+        height: 100px;
+        width: 800px;
+        background-color: white;
+        position: relative;
+        z-index: 1;
+        top: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="blue">
+      <div class="redX"></div>
+      <div class="redY"></div>
+      <div class="whiteX"></div>
+      <div class="whiteY"></div>
+    </div>
+  </body>
+</html>

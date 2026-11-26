@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .yellow {
+        width: 600px;
+        height: 400px;
+        background-color: rgb(255, 208, 0);
+        position: relative;
+        z-index: -1;
+      }
+      .red {
+        width: 600px;
+        height: 200px;
+        background-color: red;
+        top: 200px;
+        position: absolute;
+        z-index: 1;
+      }
+      .green {
+        height: 400px;
+        width: 250px;
+        background-color: green;
+        position: absolute;
+        z-index: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="yellow">
+      <div class="red"></div>
+      <div class="green"></div>
+    </div>
+  </body>
+</html>

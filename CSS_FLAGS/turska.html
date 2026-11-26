@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .red {
+        background-color: red;
+        height: 500px;
+        width: 800px;
+        position: relative;
+        z-index: 0;
+      }
+      .moon {
+        background-color: white;
+        height: 270px;
+        width: 270px;
+        border-radius: 50%;
+        left: 100px;
+        top: 100px;
+        position: absolute;
+        z-index: 1;
+      }
+      .moonr {
+        background-color: red;
+        height: 230px;
+        width: 230px;
+        border-radius: 50%;
+        z-index: 2;
+        left: 150px;
+        top: 120px;
+        position: absolute;
+      }
+      .star {
+        background-color: white;
+        height: 150px;
+        width: 150px;
+        clip-path: polygon(
+          50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%
+        );
+        transform: rotate(-20deg);
+        position: absolute;
+        top: 170px;
+        left: 330px;
+        z-index: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="red">
+      <div class="moon"></div>
+      <div class="star"></div>
+      <div class="moonr"></div>
+    </div>
+  </body>
+</html>
