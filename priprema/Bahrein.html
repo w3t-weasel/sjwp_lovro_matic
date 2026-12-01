@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: gainsboro;
+      }
+      .bg {
+        height: 400px;
+        width: 700px;
+        background-color: red;
+        position: relative;
+      }
+      .white {
+        height: 400px;
+        width: 233px;
+        background-color: white;
+        position: absolute;
+        clip-path: polygon(
+          66% 0%,
+          100% 8%,
+          66% 16%,
+          100% 24%,
+          66% 32%,
+          100% 25%,
+          66% 60%
+        );
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg">
+      <div class="white"></div>
+    </div>
+  </body>
+</html>
