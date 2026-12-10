@@ -13,27 +13,40 @@
         width: 700px;
         background-color: red;
         position: relative;
+        top: 200px;
+        left: 200px;
       }
       .white {
         height: 400px;
         width: 233px;
         background-color: white;
         position: absolute;
+        left: 55px;
         clip-path: polygon(
-          66% 0%,
-          100% 8%,
-          66% 16%,
-          100% 24%,
-          66% 32%,
-          100% 25%,
-          66% 60%
+          60% 0%,
+          100% 10%,
+          60% 20%,
+          100% 30%,
+          60% 40%,
+          100% 50%,
+          60% 60%,
+          100% 70%,
+          60% 80%,
+          100% 90%,
+          60% 100%
         );
+      }
+      .whitefull {
+        background-color: white;
+        height: 400px;
+        width: 195px;
       }
     </style>
   </head>
   <body>
     <div class="bg">
       <div class="white"></div>
+      <div class="whitefull"></div>
     </div>
   </body>
 </html>

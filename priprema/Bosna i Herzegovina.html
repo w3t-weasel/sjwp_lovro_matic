@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .plavo {
+        background-color: blue;
+        height: 400px;
+        width: 700px;
+        position: relative;
+      }
+      .zuto {
+        background-color: rgb(255, 208, 0);
+        height: 400px;
+        width: 400px;
+        position: absolute;
+        left: 150px;
+        clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+      }
+      .bz {
+        background-color: white;
+        height: 75px;
+        width: 75px;
+        position: absolute;
+        clip-path: polygon(
+          50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%
+        );
+      }
+      #z1 {
+        left: 35px;
+        top: -50px;
+      }
+      #z2 {
+        left: 90px;
+        top: 5px;
+      }
+      #z3 {
+        left: 150px;
+        top: 65px;
+      }
+      #z4 {
+        left: 210px;
+        top: 125px;
+      }
+      #z5 {
+        left: 270px;
+        top: 180px;
+      }
+      #z6 {
+        left: 325px;
+        top: 240px;
+      }
+      #z7 {
+        left: 385px;
+        top: 300px;
+      }
+      #z8 {
+        left: 450px;
+        top: 355px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="plavo">
+      <div class="zuto"></div>
+      <div class="bz" id="z1"></div>
+      <div class="bz" id="z2"></div>
+      <div class="bz" id="z3"></div>
+      <div class="bz" id="z4"></div>
+      <div class="bz" id="z5"></div>
+      <div class="bz" id="z6"></div>
+      <div class="bz" id="z7"></div>
+      <div class="bz" id="z8"></div>
+    </div>
+  </body>
+</html>
