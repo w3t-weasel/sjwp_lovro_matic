@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #kartica {
+        border-width: 7px;
+        border-color: black;
+        width: 500px;
+        height: 300px;
+        background-color: white;
+        border-style: solid;
+        position: relative;
+      }
+      h1 {
+        padding-left: 240px;
+        padding-top: 20px;
+        margin-bottom: 10px;
+      }
+      #opis {
+        padding-left: 210px;
+        padding-right: 60px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        text-align: center;
+      }
+      #kontakt {
+        padding-left: 210px;
+        margin-top: 10px;
+      }
+      #sm {
+        padding-left: 210px;
+      }
+      #facebook {
+        padding-left: 210px;
+      }
+      #instagram {
+        padding-left: 90px;
+      }
+      #slika {
+        height: 150px;
+        width: 150px;
+        position: absolute;
+        top: 55px;
+        left: 15px;
+        clip-path: circle(40%);
+      }
+      #original {
+        width: 400px;
+        height: 300px;
+        border-style: solid;
+        border-radius: 5px;
+        border-color: black;
+      }
+      #moje {
+        border-radius: 5px;
+        border-color: black;
+        border-style: solid;
+        background-color: #e35158;
+        height: 300px;
+        width: 400px;
+        position: relative;
+        left: 420px;
+        top: -305px;
+      }
+      #krug {
+        height: 110px;
+        width: 110px;
+        position: absolute;
+        background-color: #d9d9d9;
+        left: 145px;
+        top: 35px;
+        clip-path: circle(50%);
+      }
+      #tijelo {
+        background-color: #d9d9d9;
+        height: 150px;
+        width: 100px;
+        position: absolute;
+        left: 165px;
+        top: 120px;
+        clip-path: polygon(
+          55% 0%,
+          55% 50%,
+          70% 50%,
+          70% 60%,
+          55% 60%,
+          55% 70%,
+          87% 70%,
+          87% 90%,
+          55% 90%,
+          55% 100%,
+          15% 100%,
+          15% 0%
+        );
+      }
+      #krug_unutar {
+        height: 40px;
+        width: 40px;
+        position: absolute;
+        background-color: #e35158;
+        clip-path: circle(50%);
+        left: 180px;
+        top: 70px;
+      }
+      #orig {
+        width: 400px;
+        height: 300px;
+      }
+      p {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      h1 {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .zastava {
+        background-color: blue;
+        height: 300px;
+        width: 500px;
+        position: relative;
+        border-radius: 5px;
+        border-color: black;
+        border-style: solid;
+        z-index: -2;
+      }
+      #b1 {
+        height: 60px;
+        width: 500px;
+        background-color: white;
+        position: absolute;
+        top: 60px;
+        z-index: -1;
+      }
+      #b2 {
+        height: 60px;
+        width: 500px;
+        background-color: white;
+        position: absolute;
+        top: 180px;
+        z-index: -1;
+      }
+      #trokut {
+        height: 300px;
+        width: 250px;
+        background-color: red;
+        z-index: 2;
+        clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+      }
+      #zvijezda {
+        background-color: white;
+        height: 95px;
+        width: 95px;
+        position: absolute;
+        z-index: 3;
+        top: 105px;
+        left: 30px;
+        clip-path: polygon(
+          50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%
+        );
+      }
+    </style>
+  </head>
+  <body>
+    <div id="kartica">
+      <img
+        src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png"
+        alt="profil"
+        id="slika"
+      />
+      <h1>Lovro Matić</h1>
+      <p id="opis">
+        Ucenik tehnicke srednje skole <br />
+        Volim programiranje, fotografiranje <br />
+        i glazbu
+      </p>
+      <p id="kontakt">
+        Email: lamatic33@gmail.com <br />
+        Telefon: +385 0991324424
+      </p>
+
+      <a href="https://www.facebook.com/" id="facebook">Facebook</a>
+      <a href="https://www.instagram.com/" id="instagram">Instagram</a>
+    </div>
+    <hr />
+    <p>Lijevo original, desno moje</p>
+    <div id="original">
+      <img src="./kljuc.png" alt="kljuc" id="orig" />
+    </div>
+
+    <div id="moje">
+      <div id="krug"></div>
+      <div id="tijelo"></div>
+      <div id="krug_unutar"></div>
+    </div>
+    <hr />
+    <div class="zastava">
+      <div id="b1"></div>
+      <div id="b2"></div>
+      <div id="trokut"></div>
+      <div id="zvijezda"></div>
+    </div>
+  </body>
+</html>
